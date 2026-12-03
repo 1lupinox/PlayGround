@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <meta name="theme-color" content="#090c14" />
+  <title>NO ESTÁS SOLO — Una historia de Hollow Creek</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23090c14'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23d8a489'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23090c14'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game-shell" aria-label="Videojuego No estás solo">
+    <canvas id="game" width="960" height="540" aria-label="Juego de aventura de terror. Usa las flechas o WASD para moverte."></canvas>
+    <div id="touch-controls" aria-label="Controles táctiles">
+      <div class="dpad"><button data-key="ArrowLeft" aria-label="Izquierda">◀</button><button data-key="ArrowUp" aria-label="Arriba">▲</button><button data-key="ArrowDown" aria-label="Abajo">▼</button><button data-key="ArrowRight" aria-label="Derecha">▶</button></div>
+      <div class="actions"><button data-key="Shift" aria-label="Correr">CORRER</button><button data-key="e" aria-label="Interactuar">E</button><button data-key=" " aria-label="Saltar">SALTO</button></div>
+    </div>
+    <div id="sr-status" class="sr-only" aria-live="polite"></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
