@@ -16,3 +16,11 @@
 - 👤 [Explore the creator's projects](https://go.ondev.store/1lupinox).
 - 🌍 [Create with OMGithub](https://go.ondev.store/).
 <!-- omgithub:readme:end -->
+
+## La última función
+
+Juego de terror en primera persona para navegador. Sobrevive de medianoche a las 6:00 AM, vigila las cámaras y administra la linterna y la compuerta.
+
+- **C**: abrir/cerrar el monitor; **1–5**: cambiar cámara; **Esc**: cerrar el monitor.
+- **Espacio** (mantener): usar la linterna; **D**: alternar la compuerta.
+- También puedes usar los controles en pantalla. El sonido es opcional.

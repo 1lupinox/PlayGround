@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080b0f">
+  <link rel="icon" href="data:,">
+  <title>Turno de cierre — La última función</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="game" class="game-shell">
+    <canvas id="scene" aria-label="Vista tridimensional de la oficina"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✳</span><span>NOCTURNA <i>ENTERTAINMENT</i></span></div>
+      <div class="shift-label">SUCURSAL 04 <b>·</b> TURNO 07</div>
+      <button id="audioBtn" class="icon-btn" aria-label="Activar o silenciar sonido" title="Sonido">◖))</button>
+    </header>
+    <section class="hud" aria-live="polite">
+      <div class="clock-card"><span class="eyebrow">HORA LOCAL</span><strong id="clock">12 <small>AM</small></strong><div class="time-track"><i id="timeFill"></i></div></div>
+      <div class="status-card"><div class="status-heading"><span class="live-dot"></span><span id="statusText">SISTEMA EN LÍNEA</span></div><div class="power-row"><span>ENERGÍA</span><strong id="powerText">100<span>%</span></strong></div><div class="power-track"><i id="powerFill"></i></div><div class="usage"><span>CONSUMO</span><span id="usageBars">▮ ▯ ▯ ▯</span></div></div>
+    </section>
+    <div class="location"><span class="location-dot"></span><span id="locationText">OFICINA DE SEGURIDAD</span></div>
+    <div id="warning" class="warning" aria-live="assertive"></div>
+    <section id="cameraPanel" class="camera-panel" aria-label="Monitor de cámaras">
+      <div class="monitor-head"><div><span class="rec-dot"></span> SEÑAL EN VIVO <span class="monitor-id">/ NOCTURNA CCTV</span></div><button id="closeMonitor" class="tiny-btn">CERRAR <kbd>ESC</kbd></button></div>
+      <div class="feed-wrap"><canvas id="feed" width="900" height="500"></canvas><div class="feed-grain"></div><div class="feed-meta"><span id="feedName">CAM 01 · RECEPCIÓN</span><span id="feedTime">00:00:00</span></div><div class="signal-loss">SEÑAL INESTABLE</div></div>
+      <div class="monitor-bottom"><div class="camera-map"><span class="map-title">MAPA DEL LOCAL</span><button class="cam-node selected" data-cam="0">01</button><button class="cam-node" data-cam="1">02</button><button class="cam-node" data-cam="2">03</button><button class="cam-node" data-cam="3">04</button><button class="cam-node" data-cam="4">05</button><span class="map-line"></span></div><div class="monitor-note"><span class="live-dot"></span> <span id="camNote">Recepción · sin movimiento</span></div></div>
+    </section>
+    <footer class="controls">
+      <button id="monitorBtn" class="control monitor-control"><span class="control-icon">▤</span><span><b>MONITOR</b><small><kbd>C</kbd> · VER CÁMARAS</small></span><span class="control-state" id="monitorState">ABRIR</span></button>
+      <div class="control-group"><button id="flashBtn" class="control"><span class="control-icon">◉</span><span><b>LINterna</b><small><kbd>ESPACIO</kbd> · MANTENER</small></span><span class="control-state" id="flashState">APAGADA</span></button><button id="doorBtn" class="control"><span class="control-icon">▥</span><span><b>COMPUERTA</b><small><kbd>D</kbd> · ALTERNAR</small></span><span class="control-state" id="doorState">ABIERTA</span></button></div>
+      <div class="hint"><span class="hint-mark">!</span><span>Escucha con atención.<br>La oscuridad <em>no está vacía.</em></span></div>
+    </footer>
+    <div id="intro" class="overlay intro-overlay"><div class="intro-card"><div class="eyebrow intro-eyebrow">NOCTURNA ENTERTAINMENT PRESENTA</div><div class="intro-symbol">✳</div><h1>LA ÚLTIMA<br><span>FUNCIÓN</span></h1><p>El local cerró hace años. Pero alguien sigue haciendo la ronda.</p><div class="intro-rule"></div><p class="objective"><b>OBJETIVO</b> Sobrevive hasta las 6:00 AM.<br>Administra tu energía. Vigila los pasillos.<br><span>No dejes que llegue a la oficina.</span></p><button id="startBtn" class="start-btn">COMENZAR TURNO <span>→</span></button><div class="intro-foot">NOCHE 07 <span>·</span> 12:00 AM — 6:00 AM</div></div></div>
+    <div id="endScreen" class="overlay end-overlay hidden"><div class="end-card"><div id="endIcon" class="end-icon">✳</div><div id="endEyebrow" class="eyebrow">TURNO COMPLETADO</div><h2 id="endTitle">EL DÍA LLEGÓ</h2><p id="endCopy">La luz vuelve a entrar por las ventanas.</p><button id="restartBtn" class="start-btn">VOLVER A INTENTAR <span>↻</span></button></div></div>
+    <div class="mobile-tip">Toca los controles para sobrevivir</div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
